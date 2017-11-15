@@ -1,0 +1,13 @@
+## Table of contents:
+- [Get Started](#get-started)
+- [Configuration](#configuration)
+  - [Configuration Template](#configuration-template)
+- [Documentation](#documentation)
+  - [Adapters](#adapters)
+  - [Entity Manager](#entity-manager)
+  - [Hooks](#hooks)
+  - [Entities and Repositories](#entities-and-repositories)
+  - [Query Builder](#query-builder)
+- [Usage](#usage)
+  - [Example](#example)
+- [Todo](#todo)
